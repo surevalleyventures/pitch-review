@@ -6,7 +6,7 @@ It is built for founders of software and AI software companies, from before the 
 
 ## How to use it
 
-Add the plugin and turn on its connector. It asks for no sign-in. Then ask for a review in your own words, for example "Review my pitch deck." A card asks four questions; then attach your deck as a PDF.
+Add the plugin and turn on its connector. It asks for no sign-in. Then ask for it by name, for example "Run Pitch Review on my pitch deck." A card asks four questions; then attach your deck as a PDF.
 
 The review arrives in three scans, each ending with the report so far: the case and the numbers, then the deck slide by slide, then the business with what to fix first and the questions an investor will ask. Afterwards you can ask for two more things: your deck set beside your website, and the same deck read against the next round.
 
