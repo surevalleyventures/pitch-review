@@ -46,6 +46,8 @@ If any of these makes both true, it is not a pair. Where the deck's own definiti
 
 What is left is a pair: the same thing with two values, a total that does not match its parts, a plan that starts from a number different from today's, growth that does not follow from the levels shown, a market size and a path to revenue that imply different prices or customer counts, a round whose amount, use of funds and runway do not fit together.
 
+Where both figures are on one slide, as with a split that does not add up to its printed total, give that slide twice in `slides`, with your sum of the parts and the printed total as the two figures.
+
 **"About" covers rounding and nothing more.** Two figures for the same thing agree only where one rounds to the other at the precision it is printed: £150m and £148m, not £150m and £144m. Anything wider is a pair.
 
 **Set the plan beside what has happened.** For each rate the plan assumes (new customers a quarter, growth a month, a conversion rate), find the same rate in the deck's own history. A plan that assumes about twice what the deck shows has happened, or more, is not a pair: it is a line in `unsaid`, with both figures and their slides, and a question for the investor questions.
