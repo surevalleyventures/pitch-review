@@ -7,7 +7,7 @@ description: Reads every number in a founder's pitch deck. Lists each figure wit
 
 The rules in [pitch-review](../pitch-review/SKILL.md) apply to everything here. Read them first if you have not in this conversation.
 
-A deck is an argument made in numbers. This step reads them as an investor's analyst does on a first pass: what is each figure, what does it count, and does it agree with the others. It does not judge whether a number is good. The business reading does that, against the bars `pitch_standard` returned.
+A deck is an argument made in numbers. This step reads them as an investor's analyst does on a first pass: what is each figure, what does it count, and does it agree with the others. It does not judge whether a number is good. The business reading does that, against the bars the checks for scan 3 carry.
 
 ## What you produce
 
@@ -30,7 +30,7 @@ Go through the whole deck before you write a row, including charts, footnotes an
 For each figure that needs it, one line, of one of four kinds.
 
 - **`not-defined`.** The deck uses a term such as ARR, retention, margin, payback or customers, and nothing in the deck says what the figure counts or how it was worked out. Write the question an investor will ask. A figure whose slide prints its own working, or says what it counts, is defined, whatever the standard's definitions hold.
-- **`defined-differently`.** The deck says what the figure counts, and that differs from the published definition. Quote the definition exactly, from the definitions `pitch_standard` returned, and say what an investor will take the word to mean. Do not say the founder is wrong. Apply the notes under those definitions first: they say whom each definition is for, and that a missing term, or a shorter period that is labelled, is no fault of the deck.
+- **`defined-differently`.** The deck says what the figure counts, and that differs from the published definition. Quote the definition exactly, from the definitions the checks for scan 1 carry, and say what an investor will take the word to mean. Do not say the founder is wrong. Apply the notes under those definitions first: they say whom each definition is for, and that a missing term, or a shorter period that is labelled, is no fault of the deck.
 - **`not-dated`.** A level with no date, or growth with no period.
 - **`cumulative`.** A total that only ever rises, where a monthly or quarterly figure is the one an investor reads.
 
@@ -76,4 +76,4 @@ If the founder asks at any time what a term means, quote its definition with its
 
 ## Send the `numbers` section
 
-Call `pitch_section` with the report's token and the `numbers` section. Read the answer, and fix and resend anything refused. Then go on to [the-case](../the-case/SKILL.md), which ends the first scan.
+Hold the `numbers` section and go on to [the-case](../the-case/SKILL.md). The quick review writes neither (28 November 2026): they are the case and the numbers in full, written when the founder asks (`pitch_section` with `scans: ["case"]`) or first in scan 2 or 3, which rest on them. Send `numbers` and `case` together, in one `pitch_section` call with the report's token, with the sections of any scan asked for with them.

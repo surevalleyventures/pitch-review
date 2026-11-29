@@ -20,7 +20,7 @@ One slide, drafted now, in the founder's own words. A slide can only show what t
 
 ## 2. Load what investors read there
 
-From the standard `pitch_standard` returned for this founder:
+From the checks Pitch Review's answers carried for this founder:
 
 - The template slide: its title for this kind of company, the job it does, what investors read there, and the common mistakes.
 - The marks you gave this slide, and the parts whose statuses point at it, each with its written tests and its line on what would evidence it.

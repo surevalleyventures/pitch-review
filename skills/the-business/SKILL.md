@@ -1,6 +1,6 @@
 ---
 name: the-business
-description: Reads the business as the deck shows it, against the bar for the round being raised. Gives every part of the six pillars a status (Shown, Claimed, Not met or Unknown) with its slide, a quotation and one sentence of reasoning, reading each figure against the numbers reading first, marks each red flag as present, clear or not checked, and reports the measures always given beside the pillars, such as gross margin and cash burned against new revenue. Use after the deck has been marked as a document, and whenever a founder disputes a status, asks why something is marked Claimed or Unknown, asks what would count as evidence, or asks which round the business is ready for.
+description: Reads the business as the deck shows it, against the bar for the round being raised. Gives every part of the six pillars a status (Shown, Claimed, Not met or Unknown) with its slide, a quotation and one sentence of reasoning (an Unknown part takes only its status), reading each figure against the numbers reading first, marks each red flag as present, clear or not checked, and reports the measures always given beside the pillars, such as gross margin and cash burned against new revenue. Use after the deck has been marked as a document, and whenever a founder disputes a status, asks why something is marked Claimed or Unknown, asks what would count as evidence, or asks which round the business is ready for.
 ---
 
 # The business
@@ -11,7 +11,7 @@ A deck is nearly all claims. This reading says, part by part, what the deck show
 
 ## What you work from
 
-From `pitch_standard`: six pillars, each with its indicators, and each indicator with its parts. The part is the unit you give a status to. It carries its own written test for Shown, for Claimed and for Not met, and its bar for this round.
+From the checks for scan 3 (`pitch_section` with `scans: [3]`, in every part): six pillars, each with its indicators, and each indicator with its parts. The part is the unit you give a status to. It carries its own written test for Shown, for Claimed and for Not met, and its bar for this round.
 
 From your own reading: the slide list and the `numbers` section.
 
@@ -22,19 +22,19 @@ Statuses come from the deck alone. Not from what the founder says in conversatio
 Go pillar by pillar, in the tool's order. Send every part but those the standard lists as "does not apply", with the words "Do not send it". Give the status "does not apply" yourself only where a part's own text says it does not apply to this company, never because a check is hard for it or the company is early.
 
 1. **Find the slide.** Start where the part says to read it from a deck. Then look in `figures` and your slide list for the same thing elsewhere, the appendix included.
-2. **If the deck is silent, the status is Unknown.** It carries a reason and no evidence. Silence is never Not met. If the only page that might answer could not be read, the status is Unknown, and the reason names that page.
+2. **If the deck is silent, the status is Unknown.** It carries only the part's id and its status: no evidence and, since 28 November 2026 (Barry, for speed), no sentence. The report already says what an investor will ask for and what good looks like. List every part all the same: one left out is refused. Silence is never Not met. If the only page that might answer could not be read, the status is still Unknown.
 3. **Otherwise apply the part's three written tests, as written, in this order.**
    - Not met: the deck's own words or figures show the bar is not reached.
    - Shown: the slide meets the Shown test in full. It gives a reader something to check.
    - Claimed: the slide meets the Claimed test. The deck says it and shows nothing behind it.
-   - None of the three: the status is Unknown, and the reason says what the slide does say.
+   - None of the three: the status is Unknown, with no sentence.
 4. **Give the evidence and one sentence of reasoning.** The evidence is the slide and one run of words copied exactly from it, 200 characters at most. The reason names what in the quotation meets the test.
 
 The quotation has to carry the status. If the test is met only with words that are not in the quotation, the status is too high.
 
 Give no status to an indicator or to a pillar. The server works those out from the parts.
 
-If the founder says a set of checks does not fit how they sell or what they build, an answer on the card may be wrong. Confirm it with them. A changed answer means `pitch_standard` again and a new report: the profile cannot change within one.
+If the founder says a set of checks does not fit how they sell or what they build, an answer on the card may be wrong. Confirm it with them. A changed answer means a new report: the profile cannot change within one.
 
 ## Read every figure against the numbers
 
@@ -74,7 +74,7 @@ The review reads the business against the bar for the round being raised, and no
 
 The reading against the round after is made only when the founder asks which round they are ready for, or presses that button in the report. It is seed for a pre-seed founder and Series A for a seed founder; at Series A, before the company exists and for a company that is not software there is none.
 
-1. Call `pitch_standard` with the four answers and `scan: "next"`. It returns each part's bar at the next round, and the parts read for the next round only.
+1. Call `pitch_section` with the token and `scans: ["next"]`. It returns each part's bar at the next round, and the parts read for the next round only.
 2. Give every one of them a `nextStatus`, by the same written tests and from the same slides, against the next round's bar. A part can be Shown for this round and Not met for the next. Judge each bar by itself. The evidence rules are the same as for `status`.
 3. Call `pitch_report` with the report's token and the `next` section. The report is drawn again with the next round beside this one.
 
@@ -87,7 +87,7 @@ Look at each status once more against its quotation alone. Does the quoted text 
 
 ## Send the `business` and `measures` sections
 
-When all six pillars are done, call `pitch_section` with the report's token and the `business` section: every part in `parts`, and every red flag in `redFlags`. Then send `measures` in a call of its own. Read each answer, fix what it refuses and send that section again, whole. Never drop a part or a quotation to get through.
+When all six pillars are done, send the `business` section (every part in `parts`, and every red flag in `redFlags`) and `measures` with the rest of scan 3 in one `pitch_section` call with the report's token. Parts the standard lists as asked in due diligence are not sent: nothing is asked of them. Read the answer, fix what it refuses and send that section again, whole. Never drop a part or a quotation to get through.
 
 ## When the founder disputes a status
 
