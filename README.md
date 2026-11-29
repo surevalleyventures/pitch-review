@@ -2,7 +2,7 @@
 
 Reviews a founder's pitch deck in the chat and gives a report that keeps three readings apart: the case for the company, the deck as a document, and the business as the deck shows it, against a published standard for pre-seed, seed and Series A. Not an investment decision, not advice. The report is kept for 30 days at a private link.
 
-It is built for founders of software and AI software companies, from before the company exists to Series A, with a track for university spinouts. A company that is not software gets the deck half of the review: the business is not read, and the report says so.
+It is built for founders of software and AI software companies, from before the company exists to Series A, with a track for university spinouts. A company that is not software gets its deck and its case read: the business is not read, and the report says so.
 
 ## How to use it
 
