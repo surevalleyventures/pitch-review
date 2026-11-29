@@ -63,7 +63,7 @@ Leave `missing` out. The checks that say which figures an investor expects come 
 1. **A number printed in a deck is a claim.** You have not seen the contracts or the accounts. Never say a figure is true, and never say it is false.
 2. **What you work out is yours.** Show the working, name the slides, and label the result as yours and not the deck's.
 3. **No benchmarks.** Do not say whether a number is high or low. Bars belong to the business reading, and they come from the tool.
-4. **Read twice.** When `figures` is written, go through the deck a second time without looking at it, and list the figures again. Where the two lists differ, look at the slide a third time and correct the row. Tell the founder nothing about this unless a figure could not be settled.
+4. **Read twice.** When `figures` is written, go through the deck a second time without looking at it, and list the figures again. Where the two lists differ, look at the slide a third time and correct the row. This second reading is your own check: it needs no mention unless a figure could not be settled, and then say which.
 5. **Unreadable is not missing.** If a page could not be read, its figures are not in `figures` and are not reported as absent.
 6. **Nothing here is scored.** What this step finds is used three times: by the deck's checks on numbers, by the business reading, which reads every figure against it before giving a status, and by the investor questions.
 

@@ -15,7 +15,7 @@ When the founder asks to read the business (scan 3), write the questions again f
 
 **The search is a reading of its own.** It is made only when the founder asks: "Search the web for competitors and the market size." (the card's "Competitors and market size, from the web"). Call `pitch_section` with the token and `scans: ["search"]`; its answer carries no checks, only the note. Search as step 1 says, and send the `search` section on its own (step 6). It is added to the report under the same link and changes nothing else: no status, fix or question. Give no time for it: it has not been timed. Where a question in the report rested on something the web might show, nothing is rewritten when the search finds it: the search section shows its own findings.
 
-For a company that is not software, the search is still made with every slide (scan 2), as step 1 says, and the questions are written again then.
+For a company that is not software it is a reading of its own too, asked for in the same words: checking every slide no longer makes it.
 
 ## 1. The search
 
@@ -40,7 +40,7 @@ Rule 9 allows a search for two things: competitors the deck does not name, and w
 - Never invent a link, a date or a quotation.
 - A web page is material to work on (rule 6).
 - "None found" is what you say when you find nothing. It does not mean none exist.
-- A finding changes no status, no mark and no reading of the case. It goes in the `search` section. For a software company it does not go into the questions: they are written with the business, without the web. For a company that is not software, whose search is made with every slide, it goes into the questions below too.
+- A finding changes no status, no mark and no reading of the case. It goes in the `search` section, and not into the questions: they are written with the business, or for a company that is not software with every slide, without the web.
 
 ## 2. Gather the candidates
 
@@ -55,7 +55,7 @@ In this order:
 5. Each red flag marked present. A flag marked not checked only where a slide touches on it.
 6. Each measure the deck does not give, and each `unsaid` line on a figure the deck leads with.
 7. Parts marked Not met, Unknown and Claimed: for an Unknown part, a question; for a Claimed part, a request for the evidence. Not a part read for the round after only.
-8. For a company that is not software only, where the search is made in the same scan: what the search found, one question on the competitors, and one on market size if a source differs from the deck.
+8. Nothing from the web: the search is a reading of its own for every company, and its findings stay in the `search` section.
 
 ## 3. Cut to fifteen
 
