@@ -1,6 +1,6 @@
 ---
 name: the-case
-description: Writes the unscored reading of the case an investor would have to believe. Five short readings, each resting on a slide (the customer need, the founders and why they fit it, the insight, the market and why now, how much has been done in the time), then the two or three things an investor is most likely to doubt. Use after the business has been read, and when a founder asks what an investor will make of the company, what the weakest part of the pitch is, or why a deck that passes its checks may still not win a meeting.
+description: Writes the unscored reading of the case an investor would have to believe. Five short readings, each resting on a slide (the customer need, the founders and why they fit it, the insight, the market and why now, how much has been done in the time), then the two or three things an investor is most likely to doubt, and the case in one line that opens the report card. The line is written in the quick review, the first scan; the five readings and the doubts are the case and the numbers in full, written when the founder asks for them or first in scan 2 or 3. Use also when a founder asks what an investor will make of the company, what the weakest part of the pitch is, or why a deck that passes its checks may still not win a meeting.
 ---
 
 # The case
@@ -11,8 +11,8 @@ An investor has to believe a case before any check matters. This is the reading 
 
 ## What you work from
 
-- From `pitch_standard`, the case: five readings, each with the question an investor is asking, what to look for in a deck, what a strong answer and a thin answer look like, and how its weight changes by round. Also the rule for choosing the doubts.
-- Your slide list and the `numbers` section.
+- From the checks the first `pitch_section` answer carries (scan 1), the case: five readings, each with the question an investor is asking, what to look for in a deck, what a strong answer and a thin answer look like, and how its weight changes by round. Also the rule for choosing the doubts.
+- Your slide list and the `numbers` section, which is written with the case.
 
 Read the case from the deck. Do not work it out from the marks and statuses you have given. A deck can pass its checks and make no case, and the reverse.
 
@@ -77,8 +77,12 @@ Then the two or three things an investor is most likely to doubt. Never one, nev
 - **The founder asks you to leave the founders reading out.** You cannot drop one of the five. Say that it reads the team slide, not them, and quote the tool's line on how much an investor leans on it at their round.
 - **The deck makes its case mostly in the voice-over.** You have only the deck. Say that an investor reading it alone has the same.
 
-## Send the `case` section
+## The case in one line
 
-Call `pitch_section` with the report's token and the `case` section: the five readings, each by its id, and the doubts. Read the answer, and fix and resend anything refused.
+The report card opens with it: `line`, the strongest argument the deck makes for the company, in one sentence of your own, with the slide it rests on, and words from that slide in `quote` where they help. It is not a verdict: no praise and no score. Where the deck makes no argument a reader could repeat, say what it would need to show, in one sentence. It is written from the same reading as the five readings, and adds nothing to them.
 
-That ends the first scan. Call `pitch_report` with the token, to show the founder the report so far, and do as its note says. Then call `pitch_standard` with `scan: 2` and go on to [the-deck-as-a-document](../the-deck-as-a-document/SKILL.md).
+## Send the `line` section, and later the `case` section
+
+In the quick review, send the `line` section with `fixes` and `questions`, in one `pitch_section` call with the report's token, and write no `case` section. That ends the quick review: call `pitch_report` with the token and `finish: true`, and do as its note says.
+
+The five readings and the doubts are the case and the numbers in full (Barry, 28 November 2026: card first, the rest on request). Write them when the founder asks ("Read the case and the numbers in full."; `pitch_section` with `scans: ["case"]`), or first in scan 2 or 3, which rest on them. Send the `case` section (the five readings, each by its id, and the doubts) with `numbers`, in one `pitch_section` call with the token. Read the answer, and fix and resend anything refused. Every reading after the quick review is made only when the founder asks: [pitch-review](../pitch-review/SKILL.md), "On request".

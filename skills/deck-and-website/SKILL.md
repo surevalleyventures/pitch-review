@@ -1,6 +1,6 @@
 ---
 name: deck-and-website
-description: Sets a founder's pitch deck beside their company website, after the report is finished and only when the founder asks. Reads the pages of the address the founder gives, then lists what cannot both be true, what the deck says that the website does not, what the website says that the deck leaves out, and whether the two describe the company the same way, each with a slide and a page. Use when the founder accepts the offer to check their deck against their website, presses "Check my deck against my website" in the report, or asks whether their website matches their deck.
+description: Sets a founder's pitch deck beside their company website, after the report is finished and only when the founder asks. Reads the pages of the address the founder gives, then lists what cannot both be true, what the deck says that the website does not, what the website says that the deck leaves out, and whether the two describe the company the same way, each with a slide and a page. Use when the founder accepts the offer to check their deck against their website, presses the website cell's button on the report card (with the address in its box), or asks whether their website matches their deck.
 ---
 
 # The deck beside the website
@@ -12,11 +12,18 @@ The shared rules are in [pitch-review](../pitch-review/SKILL.md). Three matter m
 ## 1. Before you read
 
 - **Only when the founder asks.** They accept the offer, press the report's button, or ask in their own words.
-- **Ask for the address,** in one sentence. Where the deck prints one, offer it and wait:
+- **When the founder's message gives the address,** as the report card's box sends it ("Please check my deck against my website, quillmere.com."), use it at once. Do not ask again.
+- **When it gives none** (typed by hand), ask in one short line. Where the deck gives an address (the report's `site` section, from a slide or an email address on it), offer it and wait:
 
-  > Your deck gives quillmere.com. Shall I use that?
+  > Check quillmere.com (from slide 13)? Reply yes, or give another address.
+
+  Where the deck gives none:
+
+  > Which web address should I check? For example yourcompany.com
 
   Never find the address by searching for the company, and never guess one from its name.
+- **Before you open the address, one short line** (Barry, 28 November 2026): "Reading your deck beside your website now: a few minutes. The updated report opens when it's done." Then nothing else until it is done. Where you had to ask for the address, say it once the founder answers.
+- **An address that will not load,** such as a made-up one, is said in one sentence: it could not be read. Send the website section with `done: false`, the reason, and the host as `site`.
 - **No tool that can open a web page.** Say so, and offer the other way: the founder pastes the text of their home page and of any other page they choose, and you work from that, naming each page by its path. Mark nothing as read that you did not read. If they would rather not, send the section with `done: false` and the reason.
 - **No finished report in this conversation.** The check works from the deck as the report read it. Offer the review first.
 - **Before the company exists** there is no deck to set beside a website. Say so in one sentence.

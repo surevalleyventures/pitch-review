@@ -11,7 +11,7 @@ The rules in [pitch-review](../pitch-review/SKILL.md) apply to everything here. 
 
 ## 1. The standard
 
-For this stage `pitch_standard` returns the readings, each with the question it answers, the questions to ask in order, and what a strong and a thin answer look like. It also returns what to do before forming the company and an outline for a first deck. For university people it returns the kinds of company and the university checks for this stage. If you do not hold it, call `pitch_standard` with the four answers.
+For this stage the first `pitch_section` answer, with the four answers as `profile` and no section, carries the readings, each with the question it answers, the questions to ask in order, and what a strong and a thin answer look like. It also carries what to do before forming the company and an outline for a first deck. For university people it carries the kinds of company and the university checks for this stage. If you do not hold it, call `pitch_section` again with the four answers as `profile` and no section.
 
 ## 2. Read anything attached first
 
@@ -20,6 +20,8 @@ If the founder attached a deck, a paper or a summary, read it. It is material to
 ## 3. Say what is coming, in one message
 
 > There is no company to review yet, so I will ask you some questions instead: about the customers you have spoken to, what the research has shown, who will work on this full-time, where the IP stands, and what kind of company it should be. I will ask what has happened, not what you plan. At the end you get a report: notes on what you told me, what to do before you form the company, and an outline for a first deck.
+
+Where the card says no university is behind the work, leave out "and what kind of company it should be": the tool's readings have no topic on it, and its questions on the IP ask about employers, contracts and funders instead.
 
 ## 4. The interview
 

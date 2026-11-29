@@ -7,7 +7,7 @@ description: Reads the university relationship for a spinout or a university sta
 
 The rules in [pitch-review](../pitch-review/SKILL.md) apply to everything here. Read them first if you have not in this conversation.
 
-This reading sits outside the six pillars and is never counted with them. It is for a company built on a university's IP, and for one founded by university people. Every rule, percentage and term in it comes from `pitch_standard` or `pitch_reference`, with its source and date. Give none from memory: university policies change, and the tools hold the dated wording.
+This reading sits outside the six pillars and is never counted with them. It is for a company built on a university's IP, and for one founded by university people. Every rule, percentage and term in it comes from the checks Pitch Review's answers carry, or from `pitch_reference`, with its source and date. Give none from memory: university policies change, and the tools hold the dated wording.
 
 ## 1. Settle the kind of company
 
@@ -16,7 +16,8 @@ Do this before the first `pitch_section` call: the kind is the profile's `univer
 The standard names the kinds of company, what each means and what each owes the university. The card's answer gives the kind. One thing can still be open. If the founder's answer was that university people founded the company and it uses none of the university's IP, the company may still draw on know-how a researcher built up at the university, and that is a different kind.
 
 - Quote the kinds' meanings from the standard and ask, once, which fits.
-- If the kind changes, call `pitch_standard` again with it.
+- If the kind changes before the first `pitch_section` call, use the new answer; after it, a changed kind is a new report.
+- **"University research, not sure which yet"** is a fifth answer on the card. Read the checks the standard gives for it. On who owns the IP, do not decide: say what to check with the tech transfer office, and keep the question open in the reading.
 - If the founder does not know, say who would: the university's technology transfer office. Keep the card's answer, and say in the reading that the kind is not settled.
 
 ## 2. Find the university's own terms

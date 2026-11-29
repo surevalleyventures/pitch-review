@@ -8,7 +8,7 @@ It is built for founders of software and AI software companies, from before the 
 
 Add the plugin and turn on its connector. It asks for no sign-in. Then ask for it by name, for example "Run Pitch Review on my pitch deck." A card asks four questions; then attach your deck as a PDF.
 
-The review arrives in three scans, each ending with the report so far: the case and the numbers, then the deck slide by slide, then the business with what to fix first and the questions an investor will ask. Afterwards you can ask for two more things: your deck set beside your website, and the same deck read against the next round.
+A quick review comes first, as fast as it can be made: the case in one line, the three things to fix first and the questions investors will ask first. Then you can ask for the case and the numbers in full, for every slide to be checked and for the business to be read. Afterwards you can ask for two more things: your deck set beside your website, and the same deck read against the next round.
 
 ## What data it sends
 

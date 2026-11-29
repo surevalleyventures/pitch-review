@@ -12,7 +12,7 @@ This reading asks one question: is the document doing its job? It does not ask w
 ## What you work from
 
 - Your slide list and the `numbers` section.
-- From `pitch_standard`: the deck template for this round, and the checks on the deck as a whole. Each template slide has a title, the job it does, its checks (what investors read there) and its mistakes. Every check carries its own written test for each mark.
+- From the checks for scan 2 (`pitch_section` with `scans: [2]`): the deck template for this round, and the checks on the deck as a whole. Each template slide has a title, the job it does, its checks (what investors read there) and its mistakes. Every check carries its own written test for each mark.
 - For a company with a university link, the `university.deck` checks the standard adds. They go in `whole` with the whole-deck checks, and are marked as slide checks are.
 
 ## 1. Find each check's content, wherever it sits
@@ -42,6 +42,8 @@ Give each check one mark, by its written test, in the tool's wording.
 - Every mark carries one sentence of reason. Done and partly also carry the page and a quotation from it, of 200 characters at most. Not done carries the page where there is one.
 - A check whose test turns on a sum takes the working from the numbers reading, and gives it in the reason.
 - A fault marked under one check does not fail another whose own test the page meets.
+- **One fault, one finding.** One passage of the deck is the reason for at most one mark below Done on a slide. Where the same words would fail two checks, mark the check they most directly fail, and mark the other on what else the slide shows. Where nothing else on the slide bears on the other, give it the higher mark its written test allows, and say in its reason, in a few words, that the same line is already counted under the first.
+- **The written test still decides.** This changes no test: every mark follows the check's own wording for Done, Partly and Not done. Where that wording forces the lower mark, the test wins, even if the same line is behind both.
 - **Does not apply** is refused for a software company. For a company that is not software, pitch-review, "A company that is not software", says when it is the mark and when the nearest thing the deck shows is marked instead. It carries a reason, and no page or quotation. No fix and no question rests on a check marked this way.
 
 ## 3. Mark the common mistakes
@@ -50,6 +52,7 @@ Each mistake is present or not present.
 
 - Present only where you can point at it on a page: the words, or, on a page seen as a picture, what is on it.
 - Never present because something is missing. Silence is marked on the check that asks for the thing, not as a mistake.
+- Present only where it adds something a check on that slide has not already said. The same line is never present as two mistakes: choose the one that fits best, and mark the other not present, with a reason naming where the line is already counted.
 - Where you could not see what the mistake turns on, it is not present, and its reason says it could not be seen.
 
 ## 4. Mark the deck as a whole
@@ -76,4 +79,4 @@ Answer from the marks, one slide or one check at a time, and quote the check. Sa
 
 ## Send the `deck` section
 
-Call `pitch_section` with the report's token and the `deck` section, whole: every check in `checks`, every mistake in `mistakes`, and the whole-deck checks in `whole`, each by its id. Read the answer, and fix and resend anything refused. That ends the second scan. Call `pitch_report` with the token, to show the founder the report so far, and do as its note says. Then call `pitch_standard` with `scan: 3`, hold every part of it, and go on to [the-business](../the-business/SKILL.md), or, for a company that is not software, to [university-spinouts](../university-spinouts/SKILL.md) where the card names a university link and otherwise to [deck-fix-or-business-gap](../deck-fix-or-business-gap/SKILL.md).
+Call `pitch_section` with the report's token and the `deck` section, whole: every check in `checks`, every mistake in `mistakes`, and the whole-deck checks in `whole`, each by its id. Read the answer, and fix and resend anything refused. That ends the second scan. Where the founder also asked for the business, add `scans: [3]` to that same call, hold every part of what it carries, and go on to [the-business](../the-business/SKILL.md). Otherwise call `pitch_report` with the token to show the report again, and do as its note says. For a company that is not software, scan 2 also holds [university-spinouts](../university-spinouts/SKILL.md) where the card names a university link, the search, and the fixes and questions written again ([deck-fix-or-business-gap](../deck-fix-or-business-gap/SKILL.md), [investor-questions](../investor-questions/SKILL.md)): send them with `deck` in one call.

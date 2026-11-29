@@ -1,7 +1,7 @@
 {
   "name": "pitch-review",
   "displayName": "Pitch Review",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Reviews a founder's pitch deck in the chat and gives a report that keeps three readings apart: the case for the company, the deck as a document, and the business as the deck shows it, against a published standard for pre-seed, seed and Series A. Not an investment decision, not advice. The report is kept for 30 days at a private link.",
   "author": {
     "name": "Sure Valley Ventures",

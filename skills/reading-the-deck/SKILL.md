@@ -66,10 +66,10 @@ Note these for `company`, beside its name, each as the deck states it, and keep 
 
 Then check them against the card, before any section is sent: the profile cannot change within a report.
 
-- **The founder was unsure of the round.** Suggest the round the deck names on its title or ask slide. If it names none, say in a sentence what you see, and ask which round they mean to raise. Do not infer a round from revenue or from the size of the ask. The founder chooses, and then you call `pitch_standard`.
-- **The deck and the card disagree** on the round, on whether this is software at all, on whether it is AI software, or on how it is sold. Ask the founder which is right, once. Their answer stands. If it changes one of the four answers, call `pitch_standard` again.
+- **The founder was unsure of the round.** Suggest the round the deck names on its title or ask slide. If it names none, say in a sentence what you see, and ask which round they mean to raise. Do not infer a round from revenue or from the size of the ask. The founder chooses, and then you make the first `pitch_section` call.
+- **The deck and the card disagree** on the round, on whether this is software at all, on whether it is AI software, or on how it is sold. Ask the founder which is right, once. Their answer stands. If it changes one of the four answers before the first `pitch_section` call, use the new answer; after it, it is a new report.
 - **The card names a university link.** Settle which kind of company it is now, as university-spinouts, step 1, says.
-- **A product that is not software.** Do not stop. Where the card says "Not software", carry on as pitch-review, "A company that is not software", says: the deck is read and the business is not. Where the card says software and the deck shows a medicine, a device or other hardware, ask the founder which it is, once; their answer stands, and if it changes the card's answer, call `pitch_standard` again.
+- **A product that is not software.** Do not stop. Where the card says "Not software", carry on as pitch-review, "A company that is not software", says: the deck is read and the business is not. Where the card says software and the deck shows a medicine, a device or other hardware, ask the founder which it is, once; their answer stands, and if it changes the card's answer, it is a new report with the new answer.
 - **Outside what Pitch Review is built for.** If the deck shows a round after Series A, say so and stop:
 
   > Pitch Review is built for companies raising up to a Series A. Its checks would not fit this deck, so a report would mislead you.
@@ -84,6 +84,6 @@ If every page was seen as a picture, say nothing yet.
 
 ## Send the `seen` section
 
-Call `pitch_section` with the `seen` section: `pages` and `company`. This is the first call of the review, so it carries the four answers as `profile`, and it returns the report's token. Keep the token: every later call carries it as `report`, with no `profile`.
+Call `pitch_section` with the `seen` section: `pages` and `company`. This is the first call of the review, so it carries the four answers as `profile`, and it returns the report's token and the checks for scan 1. Keep the token: every later call carries it as `report`, with no `profile`.
 
 Keep the slide list too. Every later step points at these page numbers. Go on to [reading-the-numbers](../reading-the-numbers/SKILL.md).
