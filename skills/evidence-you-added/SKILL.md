@@ -29,4 +29,4 @@ Send it as the `added` section with `pitch_report` and the token. On a report st
 
 ## What to say
 
-Say once that the deck's own marks stay as they are until the deck itself shows the evidence, and then, for the first item, what to put on which slide. Do not say a status has moved, would move or should have been different, and do not count what the documents show.
+Say once that the deck's own marks stay as they are, and then, for the first item on a check the deck does not show yet, what to put on which slide. Where the deck already shows a check, say so: the evidence leaves its mark as it is. Do not say a status has moved, would move or should have been different, and do not count what the documents show.
